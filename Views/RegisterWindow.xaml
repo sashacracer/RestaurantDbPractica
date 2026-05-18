@@ -1,0 +1,24 @@
+﻿<Window x:Class="RestaurantDbPractica.Views.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Регистрация" Height="600" Width="430"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Background="#F5F5F5">
+    <Grid Margin="25">
+        <StackPanel>
+            <TextBlock Text="Регистрация клиента" FontSize="24" FontWeight="Bold" Foreground="#2E7D32" Margin="0,0,0,15"/>
+            <TextBlock Text="Логин"/><TextBox x:Name="LoginBox"/>
+            <TextBlock Text="ФИО"/><TextBox x:Name="FullNameBox"/>
+            <TextBlock Text="Телефон"/>
+            <TextBox x:Name="PhoneBox"
+                    PreviewTextInput="PhoneBox_PreviewTextInput"
+                    TextChanged="PhoneBox_TextChanged"
+                    MaxLength="18"
+                    ToolTip="Формат: +7 (999) 999-99-99"/>
+            <TextBlock Text="Email"/><TextBox x:Name="EmailBox" ToolTip="Формат: name@example.com"/>
+            <TextBlock Text="Пароль"/><PasswordBox x:Name="PasswordBox"/>
+            <TextBlock Text="Повтор пароля"/><PasswordBox x:Name="ConfirmPasswordBox"/>
+            <Button Content="Зарегистрироваться" Click="Save_Click" Margin="0,15,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
+

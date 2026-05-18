@@ -1,0 +1,95 @@
+﻿<UserControl x:Class="RestaurantDbPractica.Views.Pages.ClientDesksPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Бронирование столиков"
+                   FontSize="26"
+                   FontWeight="Bold"
+                   Margin="0,5,0,15"/>
+
+        <StackPanel Grid.Row="1"
+                    Orientation="Horizontal"
+                    Margin="0,0,0,12">
+
+            <TextBox x:Name="SearchBox"
+                     Width="280"
+                     Height="38"
+                     FontSize="15"
+                     Padding="10,0"
+                     VerticalContentAlignment="Center"
+                     ToolTip="Поиск по номеру, статусу или зоне"
+                     TextChanged="SearchBox_TextChanged"/>
+
+            <Button Content="Забронировать"
+                    Width="150"
+                    Height="38"
+                    Margin="10,0,0,0"
+                    Click="ReserveDesk_Click" ToolTip="Можно выбрать несколько свободных столиков через Ctrl/Shift"/>
+
+            <Button Content="Сесть за столик"
+                    Width="150"
+                    Height="38"
+                    Margin="10,0,0,0"
+                    Click="SitAtDesk_Click"/>
+
+            <Button Content="Обновить"
+                    Width="120"
+                    Height="38"
+                    Margin="10,0,0,0"
+                    Click="Refresh_Click"/>
+
+        </StackPanel>
+
+        <DataGrid x:Name="MainGrid"
+                  Grid.Row="2"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  CanUserAddRows="False"
+                  SelectionMode="Extended">
+
+            <DataGrid.Columns>
+
+                <DataGridTextColumn Header="ID"
+                                    Binding="{Binding DeskId}"
+                                    Width="70"/>
+
+                <DataGridTextColumn Header="Столик"
+                                    Binding="{Binding NumberTable}"
+                                    Width="100"/>
+
+                <DataGridTextColumn Header="Мест"
+                                    Binding="{Binding Amount}"
+                                    Width="80"/>
+
+                <DataGridTextColumn Header="Статус"
+                                    Binding="{Binding Status}"
+                                    Width="150"/>
+
+                <DataGridTextColumn Header="Зона"
+                                    Binding="{Binding Zone}"
+                                    Width="160"/>
+
+                <DataGridTextColumn Header="Бронь"
+                                    Binding="{Binding ReservationText}"
+                                    Width="220"/>
+
+                <DataGridTextColumn Header="Клиент брони"
+                                    Binding="{Binding ReservedClientName}"
+                                    Width="*"/>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+    </Grid>
+
+</UserControl>

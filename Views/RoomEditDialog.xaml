@@ -1,0 +1,33 @@
+<Window x:Class="RestaurantDbPractica.Views.RoomEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Столик" Height="470" Width="430"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Background="#FFFFFF">
+    <StackPanel Margin="25">
+        <TextBlock Text="Номер столика"/>
+        <TextBox x:Name="NumberBox"/>
+
+        <TextBlock Text="Количество мест" Margin="0,10,0,0"/>
+        <TextBox x:Name="AmountBox"/>
+
+        <TextBlock Text="Статус" Margin="0,10,0,0"/>
+        <ComboBox x:Name="StatusBox" SelectedIndex="0">
+            <ComboBoxItem Content="Свободен"/>
+            <ComboBoxItem Content="Занят"/>
+            <ComboBoxItem Content="Забронирован"/>
+        </ComboBox>
+
+        <TextBlock Text="Зона" Margin="0,10,0,0"/>
+        <ComboBox x:Name="ZoneBox" SelectedIndex="0">
+            <ComboBoxItem Content="Основной зал"/>
+            <ComboBoxItem Content="VIP-зона"/>
+            <ComboBoxItem Content="Терраса"/>
+            <ComboBoxItem Content="Барная зона"/>
+        </ComboBox>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,25,0,0">
+            <Button Content="Сохранить" Width="120" Click="Save_Click"/>
+            <Button Content="Отмена" Width="120" Style="{StaticResource SecondaryButton}" Click="Cancel_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

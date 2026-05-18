@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\clientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\clientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\clientspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\clientspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\restaurantdbpractica.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:restaurantdbpractica.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\ordercompositionspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\ordercompositionspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\ordercompositionspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\ordercompositionspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\clientdeskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\clientdeskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\clientdeskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\clientdeskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\workereditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\workereditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\bookingeditdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\bookingeditdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\clienteditdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\clienteditdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\clienteditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\clienteditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\views\\pages\\excelreportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:views\\pages\\excelreportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|c:\\mac\\home\\desktop\\restaurantdbpractica 2\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD69EEFF-A4C8-7D27-BF56-A40E76F67FF2}|RestaurantDbPractica.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderCompositionsPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\OrderCompositionsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\OrderCompositionsPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\OrderCompositionsPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\OrderCompositionsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T07:48:12.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:44:33.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:30:44.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "Views\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwC8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:31:31.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientsPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\ClientsPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientsPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\ClientsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T22:38:14.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:04:09.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:20:19.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\ClientsPage.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientsPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\ClientsPage.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAUwGIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:33:35.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RestaurantDbPractica.csproj",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\RestaurantDbPractica.csproj",
+              "RelativeDocumentMoniker": "RestaurantDbPractica.csproj",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\RestaurantDbPractica.csproj",
+              "RelativeToolTip": "RestaurantDbPractica.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T08:26:58.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\RegisterWindow.xaml",
+              "RelativeToolTip": "Views\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:34:02.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookingEditDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\BookingEditDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\BookingEditDialog.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\BookingEditDialog.xaml.cs",
+              "RelativeToolTip": "Views\\BookingEditDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:58:31.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientDesksPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientDesksPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\ClientDesksPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientDesksPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\ClientDesksPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T07:47:25.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClientEditDialog.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\ClientEditDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\ClientEditDialog.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\ClientEditDialog.xaml",
+              "RelativeToolTip": "Views\\ClientEditDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T06:25:15.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderCompositionsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\OrderCompositionsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\OrderCompositionsPage.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\OrderCompositionsPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\OrderCompositionsPage.xaml.cs",
+              "ViewState": "AgIAAF0AAAAAzszMzEwgwGsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:48:34.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClientDesksPage.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientDesksPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\ClientDesksPage.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ClientDesksPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\ClientDesksPage.xaml.cs",
+              "ViewState": "AgIAAJMAAACAlJmZmVkpwN8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:09:28.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WorkerEditDialog.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\WorkerEditDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\WorkerEditDialog.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\WorkerEditDialog.xaml",
+              "RelativeToolTip": "Views\\WorkerEditDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T06:16:23.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientEditDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\ClientEditDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ClientEditDialog.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\ClientEditDialog.xaml.cs",
+              "RelativeToolTip": "Views\\ClientEditDialog.xaml.cs",
+              "ViewState": "AgIAAHAAAACAMzMzM7MtwIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:25:46.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsersPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\UsersPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\UsersPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\UsersPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\UsersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T06:24:40.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExcelReportPage.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ExcelReportPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\ExcelReportPage.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Views\\Pages\\ExcelReportPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\ExcelReportPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAABgAAAAD8vygAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:14:52.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\RestaurantDbPractica 2\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:47:01.633Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

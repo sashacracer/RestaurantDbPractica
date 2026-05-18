@@ -1,0 +1,94 @@
+﻿<UserControl x:Class="RestaurantDbPractica.Views.Pages.ClientOrdersPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Мои заказы"
+                   FontSize="26"
+                   FontWeight="Bold"
+                   Margin="0,5,0,15"/>
+
+        <StackPanel Grid.Row="1"
+                    Orientation="Horizontal"
+                    Margin="0,0,0,12">
+
+            <ComboBox x:Name="PaymentMethodBox"
+                      Width="170"
+                      Height="38"
+                      SelectedIndex="0">
+
+                <ComboBoxItem Content="Карта"/>
+                <ComboBoxItem Content="Наличные"/>
+
+            </ComboBox>
+
+            <Button Content="Отправить оплату"
+                    Width="170"
+                    Height="38"
+                    Margin="10,0,0,0"
+                    Click="SendPaymentRequest_Click"/>
+
+            <Button Content="Обновить"
+                    Width="120"
+                    Height="38"
+                    Margin="10,0,0,0"
+                    Click="Refresh_Click"/>
+
+        </StackPanel>
+
+        <DataGrid x:Name="MainGrid"
+                  Grid.Row="2"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  CanUserAddRows="False"
+                  SelectionMode="Single">
+
+            <DataGrid.Columns>
+
+                <DataGridTextColumn Header="ID"
+                                    Binding="{Binding OrderId}"
+                                    Width="70"/>
+
+                <DataGridTextColumn Header="Дата"
+                                    Binding="{Binding DateText}"
+                                    Width="170"/>
+
+                <DataGridTextColumn Header="Столик"
+                                    Binding="{Binding DeskText}"
+                                    Width="100"/>
+
+                <DataGridTextColumn Header="Статус заказа"
+                                    Binding="{Binding OrderStatus}"
+                                    Width="140"/>
+
+                <DataGridTextColumn Header="Статус оплаты"
+                                    Binding="{Binding PaymentStatus}"
+                                    Width="170"/>
+
+                <DataGridTextColumn Header="Способ оплаты"
+                                    Binding="{Binding PaymentMethod}"
+                                    Width="150"/>
+
+                <DataGridTextColumn Header="Сумма"
+                                    Binding="{Binding TotalText}"
+                                    Width="130"/>
+
+                <DataGridTextColumn Header="Комментарий"
+                                    Binding="{Binding CommentToOrder}"
+                                    Width="*"/>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+    </Grid>
+
+</UserControl>

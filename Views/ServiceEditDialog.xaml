@@ -1,0 +1,27 @@
+<Window x:Class="RestaurantDbPractica.Views.ServiceEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Блюдо" Height="570" Width="460"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Background="#FFFFFF">
+    <StackPanel Margin="25">
+        <TextBlock Text="Название блюда"/>
+        <TextBox x:Name="TitleBox" MaxLength="100"/>
+
+        <TextBlock Text="Описание" Margin="0,10,0,0"/>
+        <TextBox x:Name="DescriptionBox" Height="70" TextWrapping="Wrap" AcceptsReturn="True"/>
+
+        <TextBlock Text="Калорийность" Margin="0,10,0,0"/>
+        <TextBox x:Name="CaloricBox"/>
+
+        <TextBlock Text="Цена" Margin="0,10,0,0"/>
+        <TextBox x:Name="PriceBox"/>
+
+        <TextBlock Text="Время приготовления, мин" Margin="0,10,0,0"/>
+        <TextBox x:Name="CookingTimeBox"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,25,0,0">
+            <Button Content="Сохранить" Width="120" Click="Save_Click"/>
+            <Button Content="Отмена" Width="120" Style="{StaticResource SecondaryButton}" Click="Cancel_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

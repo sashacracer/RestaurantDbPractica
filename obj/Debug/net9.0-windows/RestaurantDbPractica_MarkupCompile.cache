@@ -1,0 +1,20 @@
+﻿RestaurantDbPractica
+
+
+winexe
+C#
+.cs
+C:\Mac\Home\Desktop\RestaurantDbPractica 2\obj\Debug\net9.0-windows\
+RestaurantDbPractica
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Mac\Home\Desktop\RestaurantDbPractica 2\App.xaml
+29-1955423144
+
+421231826291
+254-1958766002
+MainWindow.xaml;Resources\Styles.xaml;Views\BookingEditDialog.xaml;Views\ClientDialog.xaml;Views\ClientEditDialog.xaml;Views\EntityDialogWindow.xaml;Views\ExportFilterDialog.xaml;Views\LoginWindow.xaml;Views\Pages\ClientDesksPage.xaml;Views\Pages\ClientMenuPage.xaml;Views\Pages\ClientOrdersPage.xaml;Views\Pages\ClientsPage.xaml;Views\Pages\DesksPage.xaml;Views\Pages\ExcelReportPage.xaml;Views\Pages\MenusPage.xaml;Views\Pages\OrderCompositionsPage.xaml;Views\Pages\OrdersPage.xaml;Views\Pages\PaymentsPage.xaml;Views\Pages\UsersPage.xaml;Views\Pages\WaiterDesksPage.xaml;Views\Pages\WaiterOrdersPage.xaml;Views\Pages\WaiterPaymentsPage.xaml;Views\Pages\WaitersPage.xaml;Views\PaymentEditDialog.xaml;Views\RegisterWindow.xaml;Views\RoomEditDialog.xaml;Views\ServiceEditDialog.xaml;Views\UserEditDialog.xaml;Views\WorkerEditDialog.xaml;
+
+False
+

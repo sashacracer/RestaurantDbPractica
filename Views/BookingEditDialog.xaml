@@ -1,0 +1,33 @@
+<Window x:Class="RestaurantDbPractica.Views.BookingEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Заказ" Height="750" Width="480"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Background="#FFFFFF">
+    <StackPanel Margin="25">
+        <TextBlock Text="Дата создания"/>
+        <TextBox x:Name="DateTimeOfCreationBox" ToolTip="Например: 13.05.2026 14:30"/>
+
+        <TextBlock Text="Дата закрытия" Margin="0,10,0,0"/>
+        <TextBox x:Name="DateTimeOfClosingBox" ToolTip="Можно оставить пустым"/>
+
+        <TextBlock Text="Комментарий к заказу" Margin="0,10,0,0"/>
+        <TextBox x:Name="CommentToOrderBox" Height="60" TextWrapping="Wrap" AcceptsReturn="True"/>
+
+        <TextBlock Text="Desk ID" Margin="0,10,0,0"/>
+        <TextBox x:Name="DeskIdBox"/>
+
+        <TextBlock Text="StatusOrder ID" Margin="0,10,0,0"/>
+        <TextBox x:Name="StatusOrderIdBox"/>
+
+        <TextBlock Text="Client ID" Margin="0,10,0,0"/>
+        <TextBox x:Name="ClientIdBox"/>
+
+        <TextBlock Text="Waiter ID" Margin="0,10,0,0"/>
+        <TextBox x:Name="WaiterIdBox"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,25,0,0">
+            <Button Content="Сохранить" Width="120" Click="Save_Click"/>
+            <Button Content="Отмена" Width="120" Style="{StaticResource SecondaryButton}" Click="Cancel_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

@@ -1,0 +1,21 @@
+﻿<Window x:Class="RestaurantDbPractica.Views.ClientDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Клиент" Height="420" Width="430"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Background="#FFFFFF">
+    <StackPanel Margin="25">
+        <TextBlock Text="ФИО"/>
+        <TextBox x:Name="FullNameBox" MaxLength="100"/>
+
+        <TextBlock Text="Телефон" Margin="0,10,0,0"/>
+        <TextBox x:Name="PhoneBox" MaxLength="18" ToolTip="Формат: +7 (999) 999-99-99 или +79991234567"/>
+
+        <TextBlock Text="Email" Margin="0,10,0,0"/>
+        <TextBox x:Name="EmailBox" MaxLength="100" ToolTip="Формат: name@example.com"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,25,0,0">
+            <Button Content="Сохранить" Width="120" Click="Save_Click"/>
+            <Button Content="Отмена" Width="120" Style="{StaticResource SecondaryButton}" Click="Cancel_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
